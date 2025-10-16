@@ -1,0 +1,164 @@
+# ============================================
+# FastAPI / Python / Poetry .gitignore
+# ============================================
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual Environments ---
+.env
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# --- Poetry ---
+poetry.lock
+# Uncomment if you don't want to commit the lock file (recommended for libraries)
+# Keep it if this is an app to ensure reproducible builds
+
+# --- Environment Variables ---
+*.env
+.env.*
+!example.env
+
+# --- Byte-compiled / C extensions ---
+*.so
+
+# --- Distribution / Packaging ---
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- Logs & Runtime Files ---
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+# --- Unit Test / Coverage Reports ---
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+*.pytest_cache/
+pytestdebug.log
+
+# --- MyPy & Pyright ---
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+
+# --- ID
+
+# ============================================
+# Code Editors & IDEs
+# ============================================
+
+# --- Visual Studio Code ---
+.vscode/
+.history/
+*.code-workspace
+
+# --- JetBrains (PyCharm, IntelliJ, WebStorm, etc.) ---
+.idea/
+*.iml
+out/
+.idea_modules/
+*.ipr
+*.iws
+.idea/**/workspace.xml
+.idea/**/tasks.xml
+.idea/**/dictionaries
+.idea/**/shelf/
+.idea/**/contentModel.xml
+.idea/**/dataSources/
+.idea/**/dataSources.ids
+.idea/**/sqlDataSources.xml
+.idea/**/dynamic.xml
+.idea/**/uiDesigner.xml
+.idea/**/gradle.xml
+.idea/**/libraries
+.idea/**/modules.xml
+
+# --- Sublime Text ---
+*.sublime-project
+*.sublime-workspace
+
+# --- Atom Editor ---
+.atom/
+*.coffee
+
+# --- VS (Visual Studio) ---
+.vs/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# --- Eclipse / PyDev ---
+.project
+.pydevproject
+.metadata/
+tmp/
+*.tmp
+*.bak
+*.swp
+
+# --- Emacs ---
+*~
+\#*\#
+.\#*
+
+# --- Vim ---
+*.swp
+*.swo
+*.viminfo
+*.un~
+Session.vim
+
+# --- Notepad++ ---
+*.bak
+
+# --- TextMate ---
+*.tmproj
+*.tmproject
+
+# --- Mac / OS Editor Junk ---
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# --- Windows OS Junk ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
