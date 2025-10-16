@@ -1,0 +1,25 @@
+[project]
+name = "fastapiproject"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Ahmed Alnaqa",email = "ahmed.elnaqaa@blnk.ai"}
+]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi (>=0.119.0,<0.120.0)",
+    "uvicorn (>=0.37.0,<0.38.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "black (>=25.9.0,<26.0.0)",
+    "isort (>=7.0.0,<8.0.0)",
+    "pytest (>=8.4.2,<9.0.0)"
+]
